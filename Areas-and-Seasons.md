@@ -1,6 +1,6 @@
-Areas are the definition of the areas of the farm, each area can have many other areas inside defined by the user.
+**Areas** are the definition of the areas of the farm, each area can have many other areas inside defined by the user.
 A hiearchy tree of areas is created to get each side of the farm registered on the system.
 
 The area will be drawn on the map, getting location and calculating the space of the area. Each area can have a season registered, where will be defined what cultivar is planted, and with this you can controll harvests, maintenances etc.
 
-Each Season will have 4 stages, seeded, transplanted, harvesting and finished. With this we try to reach all the stages needed to control any kind of cultivation. Each stage of season can be used on a different area. To keep tracking of seeding new plants, transplanting it to the right place, then start been harvested, if is a single harvest cultivar, it will be finished on harvest, but if is multiple harvests or even multiple years of season, everything will be tracked down, until the finishing of the season, thats it when the plants die and will be replaced.
+Each **Season** will have 4 stages, **seeded**, **transplanted**, **harvesting **and **finished**. With this we try to reach all the stages needed to control any kind of cultivation. Each stage of season can be used on a different area. To keep tracking of seeding new plants, transplanting it to the right place, then start been harvested, if is a single harvest cultivar, it will be finished on harvest, but if is multiple harvests or even multiple years of season, everything will be tracked down, until the finishing of the season, thats it when the plants die and will be replaced.
